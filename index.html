@@ -3,6 +3,18 @@
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#090909">
+<meta name="google-site-verification" content="qrsMi8hYKR3CPjNWivEUydahaAbDpvys96KcORIulzM">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="محمد رمضان الحرباوي">
+<meta name="keywords" content="محمد رمضان الحرباوي, مهندس برمجيات, تطوير مواقع, تطوير تطبيقات, Web Developer, Software Engineer, Egypt">
+<meta property="og:type" content="website">
+<meta property="og:title" content="محمد رمضان الحرباوي | مهندس برمجيات ومطور ويب">
+<meta property="og:description" content="أحوّل الأفكار إلى مواقع وتطبيقات وتجارب رقمية مميزة. اكتشف أعمالي وتواصل معي لتنفيذ مشروعك.">
+<meta property="og:image" content="profile.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="محمد رمضان الحرباوي | Software Engineer">
+<meta name="twitter:description" content="تطوير مواقع الويب والتطبيقات والتجارب الرقمية.">
+
 <meta name="description" content="محمد رمضان الحرباوي — مهندس برمجيات ومطور تجارب رقمية.">
 <title>محمد رمضان الحرباوي | Software Engineer</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,7 +31,37 @@
 .contact-actions{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
 .contact-detail{display:inline-flex;align-items:center;gap:8px;font-size:10px;color:#e6d6c2;border-bottom:1px solid #b88c5366;padding:10px 0}
 @media(max-width:650px){.contact-actions{align-items:flex-start;flex-direction:column;gap:10px}}
+
+
+/* Search visibility, project previews, lead capture and WhatsApp */
+.project-visual{position:relative;overflow:hidden;background:radial-gradient(circle at 50% 45%,#392a1b,#111 68%)}
+.project-preview{position:absolute;inset:0;width:100%;height:100%;border:0;opacity:.76;transform:scale(.48);transform-origin:top left;width:208.4%;height:208.4%;pointer-events:none;background:#fff}
+.project-visual:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#08080822,#08080888);pointer-events:none}
+.project-num,.project-tag,.project-open,.visual-emblem{z-index:2}
+.project-open{z-index:3}
+.lead-form{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px;max-width:720px;margin:28px 0 24px;position:relative;z-index:2}
+.lead-form label{font-size:11px;color:#d9ad66;align-self:end}
+.lead-form input,.lead-form select,.lead-form textarea{grid-column:span 1;width:100%;background:#ffffff0d;border:1px solid #ffffff2b;border-radius:5px;padding:13px;color:#f4f0e9;font:12px Alexandria,Manrope}
+.lead-form textarea{grid-column:1/-1;resize:vertical}
+.lead-form button{grid-column:1/-1;justify-self:start;cursor:pointer}
+.lead-form select option{background:#171717;color:white}
+.whatsapp-float{position:fixed;z-index:99;bottom:22px;right:22px;display:flex;align-items:center;gap:10px;padding:10px 15px;border-radius:40px;background:#10291e;border:1px solid #2c8051;color:#d9f8e4;box-shadow:0 8px 35px #0009;font:600 11px Manrope;direction:ltr}
+.wa-icon{width:28px;height:28px;display:grid;place-items:center;border-radius:50%;background:#20b866;color:#fff;font-size:19px}
+.wa-label{white-space:nowrap}
+@media(max-width:650px){.lead-form{grid-template-columns:1fr}.lead-form input,.lead-form select,.lead-form textarea{grid-column:1/-1}.whatsapp-float{right:12px;bottom:12px}.project-preview{opacity:.58}}
 </style>
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"Person",
+ "name":"محمد رمضان الحرباوي",
+ "alternateName":"Mohamed Ramadan Alherbawy",
+ "jobTitle":"Software Engineer",
+ "email":"mailto:mhmdrmdanalhrbawy03@gmail.com",
+ "telephone":"+201500492203",
+ "sameAs":["https://github.com/mhmdrmdanalhrbawy03-glitch"]
+}
+</script>
 </head>
 <body>
 <div class="app rtl" id="app" dir="rtl">
@@ -45,11 +87,11 @@
 <section class="section wrap" id="work">
 <div class="section-heading"><div><div class="eyebrow">01 / <span data-ar="أعمال مختارة" data-en="SELECTED WORK">أعمال مختارة</span></div><h2><span data-ar="أعمال مختارة" data-en="Selected work">أعمال مختارة</span><br><em data-ar="من أعمالي" data-en="& experiments.">من أعمالي</em></h2></div><p data-ar="مشاريع وتجارب رقمية أعمل على تطويرها وبنائها. كل مشروع هنا يحكي فكرة تحولت إلى تجربة قابلة للاستخدام." data-en="Digital products and experiences I have worked on. Each project represents an idea shaped into something people can use.">مشاريع وتجارب رقمية أعمل على تطويرها وبنائها. كل مشروع هنا يحكي فكرة تحولت إلى تجربة قابلة للاستخدام.</p></div>
 <div class="projects">
-<article class="project"><div class="project-visual"><span class="project-num">01</span><div class="visual-emblem"><span>01</span><i></i></div><span class="project-tag">AI / WEB</span><a class="project-open" href="https://bacaloria-ai-agent-help-support.vercel.app/" target="_blank" rel="noopener">↗</a></div><div class="project-body"><div><small data-ar="مساعد ذكي وخدمة دعم" data-en="AI assistant & support">مساعد ذكي وخدمة دعم</small><h3 data-ar="مُعِين AI" data-en="Moeen AI">مُعِين AI</h3><p data-ar="مساعد ذكي شامل لتقديم المساعدة والدعم والإجابة عن الاستفسارات." data-en="An AI-powered assistant experience designed to help users and answer support questions.">مساعد ذكي شامل لتقديم المساعدة والدعم والإجابة عن الاستفسارات.</p></div><a class="visit" href="https://bacaloria-ai-agent-help-support.vercel.app/" target="_blank" rel="noopener"><span data-ar="زيارة المشروع" data-en="Visit project">زيارة المشروع</span> ↗</a></div></article>
-<article class="project"><div class="project-visual"><span class="project-num">02</span><div class="visual-emblem"><span>02</span><i></i></div><span class="project-tag">EDTECH</span><a class="project-open" href="https://mhmdrmdanalhrbawy03-glitch.github.io/Physical-/" target="_blank" rel="noopener">↗</a></div><div class="project-body"><div><small data-ar="بوابة تعليمية واختبارات" data-en="Learning & exam portal">بوابة تعليمية واختبارات</small><h3 data-ar="البوابة الملكية للامتحانات" data-en="Royal Exam Portal">البوابة الملكية للامتحانات</h3><p data-ar="بوابة تجمع الاختبارات والمحتوى التعليمي وأدوات المتابعة في تجربة واحدة." data-en="An educational portal bringing exams, learning content and progress tools together.">بوابة تجمع الاختبارات والمحتوى التعليمي وأدوات المتابعة في تجربة واحدة.</p></div><a class="visit" href="https://mhmdrmdanalhrbawy03-glitch.github.io/Physical-/" target="_blank" rel="noopener"><span data-ar="زيارة المشروع" data-en="Visit project">زيارة المشروع</span> ↗</a></div></article>
-<article class="project"><div class="project-visual"><span class="project-num">03</span><div class="visual-emblem"><span>03</span><i></i></div><span class="project-tag">EDTECH</span><a class="project-open" href="https://manasa-bacaloria.vercel.app/" target="_blank" rel="noopener">↗</a></div><div class="project-body"><div><small data-ar="منصة تعليمية" data-en="Educational platform">منصة تعليمية</small><h3 data-ar="منصة المنارة الشاملة" data-en="Al-Manara Platform">منصة المنارة الشاملة</h3><p data-ar="منصة تعليمية منظمة لتقديم المحتوى والموارد التعليمية للطلاب." data-en="A structured learning platform for presenting educational content and resources.">منصة تعليمية منظمة لتقديم المحتوى والموارد التعليمية للطلاب.</p></div><a class="visit" href="https://manasa-bacaloria.vercel.app/" target="_blank" rel="noopener"><span data-ar="زيارة المشروع" data-en="Visit project">زيارة المشروع</span> ↗</a></div></article>
-<article class="project"><div class="project-visual"><span class="project-num">04</span><div class="visual-emblem"><span>04</span><i></i></div><span class="project-tag">WEB PLATFORM</span><a class="project-open" href="https://boocs-bbcaloria.vercel.app/" target="_blank" rel="noopener">↗</a></div><div class="project-body"><div><small data-ar="مكتبة وموارد تعليمية" data-en="Learning library & resources">مكتبة وموارد تعليمية</small><h3 data-ar="المكتبة التعليمية الشاملة" data-en="Complete Learning Library">المكتبة التعليمية الشاملة</h3><p data-ar="مكتبة رقمية للكتب والمذكرات والكورسات والتقييمات والاختبارات التفاعلية." data-en="A digital library for books, study notes, courses, assessments and interactive exams.">مكتبة رقمية للكتب والمذكرات والكورسات والتقييمات والاختبارات التفاعلية.</p></div><a class="visit" href="https://boocs-bbcaloria.vercel.app/" target="_blank" rel="noopener"><span data-ar="زيارة المشروع" data-en="Visit project">زيارة المشروع</span> ↗</a></div></article>
-<article class="project"><div class="project-visual"><span class="project-num">05</span><div class="visual-emblem"><span>05</span><i></i></div><span class="project-tag">INTERACTIVE</span><a class="project-open" href="https://mhmdrmdanalhrbawy03-glitch.github.io/Exam-mohamed-alherbawy/" target="_blank" rel="noopener">↗</a></div><div class="project-body"><div><small data-ar="منصات وتدريبات تفاعلية" data-en="Interactive learning tools">منصات وتدريبات تفاعلية</small><h3 data-ar="مركز الحلول التعليمية" data-en="Learning Solutions Hub">مركز الحلول التعليمية</h3><p data-ar="مركز للوصول إلى تدريبات البرمجة والثقافة المالية ومتابعة الفصول والتقدم." data-en="A hub for programming and financial-literacy exercises, lessons and progress tracking.">مركز للوصول إلى تدريبات البرمجة والثقافة المالية ومتابعة الفصول والتقدم.</p></div><a class="visit" href="https://mhmdrmdanalhrbawy03-glitch.github.io/Exam-mohamed-alherbawy/" target="_blank" rel="noopener"><span data-ar="زيارة المشروع" data-en="Visit project">زيارة المشروع</span> ↗</a></div></article>
+<article class="project"><div class="project-visual"><span class="project-num">01</span><iframe class="project-preview" src="https://bacaloria-ai-agent-help-support.vercel.app/" title="معاينة مُعِين AI" loading="lazy" sandbox="allow-scripts allow-same-origin allow-forms" referrerpolicy="no-referrer"></iframe><div class="visual-emblem"><span>01</span><i></i></div><span class="project-tag">AI / WEB</span><a class="project-open" href="https://bacaloria-ai-agent-help-support.vercel.app/" target="_blank" rel="noopener">↗</a></div><div class="project-body"><div><small data-ar="مساعد ذكي وخدمة دعم" data-en="AI assistant & support">مساعد ذكي وخدمة دعم</small><h3 data-ar="مُعِين AI" data-en="Moeen AI">مُعِين AI</h3><p data-ar="مساعد ذكي شامل لتقديم المساعدة والدعم والإجابة عن الاستفسارات." data-en="An AI-powered assistant experience designed to help users and answer support questions.">مساعد ذكي شامل لتقديم المساعدة والدعم والإجابة عن الاستفسارات.</p></div><a class="visit" href="https://bacaloria-ai-agent-help-support.vercel.app/" target="_blank" rel="noopener"><span data-ar="زيارة المشروع" data-en="Visit project">زيارة المشروع</span> ↗</a></div></article>
+<article class="project"><div class="project-visual"><span class="project-num">02</span><iframe class="project-preview" src="https://mhmdrmdanalhrbawy03-glitch.github.io/Physical-/" title="معاينة البوابة الملكية للامتحانات" loading="lazy" sandbox="allow-scripts allow-same-origin allow-forms" referrerpolicy="no-referrer"></iframe><div class="visual-emblem"><span>02</span><i></i></div><span class="project-tag">EDTECH</span><a class="project-open" href="https://mhmdrmdanalhrbawy03-glitch.github.io/Physical-/" target="_blank" rel="noopener">↗</a></div><div class="project-body"><div><small data-ar="بوابة تعليمية واختبارات" data-en="Learning & exam portal">بوابة تعليمية واختبارات</small><h3 data-ar="البوابة الملكية للامتحانات" data-en="Royal Exam Portal">البوابة الملكية للامتحانات</h3><p data-ar="بوابة تجمع الاختبارات والمحتوى التعليمي وأدوات المتابعة في تجربة واحدة." data-en="An educational portal bringing exams, learning content and progress tools together.">بوابة تجمع الاختبارات والمحتوى التعليمي وأدوات المتابعة في تجربة واحدة.</p></div><a class="visit" href="https://mhmdrmdanalhrbawy03-glitch.github.io/Physical-/" target="_blank" rel="noopener"><span data-ar="زيارة المشروع" data-en="Visit project">زيارة المشروع</span> ↗</a></div></article>
+<article class="project"><div class="project-visual"><span class="project-num">03</span><iframe class="project-preview" src="https://manasa-bacaloria.vercel.app/" title="معاينة منصة المنارة الشاملة" loading="lazy" sandbox="allow-scripts allow-same-origin allow-forms" referrerpolicy="no-referrer"></iframe><div class="visual-emblem"><span>03</span><i></i></div><span class="project-tag">EDTECH</span><a class="project-open" href="https://manasa-bacaloria.vercel.app/" target="_blank" rel="noopener">↗</a></div><div class="project-body"><div><small data-ar="منصة تعليمية" data-en="Educational platform">منصة تعليمية</small><h3 data-ar="منصة المنارة الشاملة" data-en="Al-Manara Platform">منصة المنارة الشاملة</h3><p data-ar="منصة تعليمية منظمة لتقديم المحتوى والموارد التعليمية للطلاب." data-en="A structured learning platform for presenting educational content and resources.">منصة تعليمية منظمة لتقديم المحتوى والموارد التعليمية للطلاب.</p></div><a class="visit" href="https://manasa-bacaloria.vercel.app/" target="_blank" rel="noopener"><span data-ar="زيارة المشروع" data-en="Visit project">زيارة المشروع</span> ↗</a></div></article>
+<article class="project"><div class="project-visual"><span class="project-num">04</span><iframe class="project-preview" src="https://boocs-bbcaloria.vercel.app/" title="معاينة المكتبة التعليمية الشاملة" loading="lazy" sandbox="allow-scripts allow-same-origin allow-forms" referrerpolicy="no-referrer"></iframe><div class="visual-emblem"><span>04</span><i></i></div><span class="project-tag">WEB PLATFORM</span><a class="project-open" href="https://boocs-bbcaloria.vercel.app/" target="_blank" rel="noopener">↗</a></div><div class="project-body"><div><small data-ar="مكتبة وموارد تعليمية" data-en="Learning library & resources">مكتبة وموارد تعليمية</small><h3 data-ar="المكتبة التعليمية الشاملة" data-en="Complete Learning Library">المكتبة التعليمية الشاملة</h3><p data-ar="مكتبة رقمية للكتب والمذكرات والكورسات والتقييمات والاختبارات التفاعلية." data-en="A digital library for books, study notes, courses, assessments and interactive exams.">مكتبة رقمية للكتب والمذكرات والكورسات والتقييمات والاختبارات التفاعلية.</p></div><a class="visit" href="https://boocs-bbcaloria.vercel.app/" target="_blank" rel="noopener"><span data-ar="زيارة المشروع" data-en="Visit project">زيارة المشروع</span> ↗</a></div></article>
+<article class="project"><div class="project-visual"><span class="project-num">05</span><iframe class="project-preview" src="https://mhmdrmdanalhrbawy03-glitch.github.io/Exam-mohamed-alherbawy/" title="معاينة مركز الحلول التعليمية" loading="lazy" sandbox="allow-scripts allow-same-origin allow-forms" referrerpolicy="no-referrer"></iframe><div class="visual-emblem"><span>05</span><i></i></div><span class="project-tag">INTERACTIVE</span><a class="project-open" href="https://mhmdrmdanalhrbawy03-glitch.github.io/Exam-mohamed-alherbawy/" target="_blank" rel="noopener">↗</a></div><div class="project-body"><div><small data-ar="منصات وتدريبات تفاعلية" data-en="Interactive learning tools">منصات وتدريبات تفاعلية</small><h3 data-ar="مركز الحلول التعليمية" data-en="Learning Solutions Hub">مركز الحلول التعليمية</h3><p data-ar="مركز للوصول إلى تدريبات البرمجة والثقافة المالية ومتابعة الفصول والتقدم." data-en="A hub for programming and financial-literacy exercises, lessons and progress tracking.">مركز للوصول إلى تدريبات البرمجة والثقافة المالية ومتابعة الفصول والتقدم.</p></div><a class="visit" href="https://mhmdrmdanalhrbawy03-glitch.github.io/Exam-mohamed-alherbawy/" target="_blank" rel="noopener"><span data-ar="زيارة المشروع" data-en="Visit project">زيارة المشروع</span> ↗</a></div></article>
 </div><div class="section-note"><span>✳</span><span data-ar="كل مشروع هو فرصة لصناعة شيء أفضل." data-en="Every project is a chance to build something better.">كل مشروع هو فرصة لصناعة شيء أفضل.</span></div>
 </section>
 <section class="about" id="about"><div class="wrap about-grid"><div class="about-art"><div class="eagle-symbol">✳</div><div class="about-seal"><b>MR</b><span>EST. IN CURIOSITY</span></div><div class="seal-caption">CRAFT / CODE / CREATE</div></div><div class="about-copy"><div class="eyebrow">02 / <span data-ar="من أنا" data-en="ABOUT ME">من أنا</span></div><h2><span data-ar="عقلية تصنع،" data-en="A builder’s mindset,">عقلية تصنع،</span><br><em data-ar="وشغف لا يتوقف." data-en="a drive to keep creating.">وشغف لا يتوقف.</em></h2><p data-ar="أنا محمد رمضان الحرباوي، مهتم بهندسة البرمجيات وبناء المنتجات الرقمية. أستمتع بتحويل الأفكار إلى حلول عملية، من التخطيط وتصميم التجربة إلى التطوير والتحسين." data-en="I’m Mohamed Ramadan Alherbawy, passionate about software engineering and building digital products. I enjoy turning ideas into practical solutions — from planning and experience design to development and iteration.">أنا محمد رمضان الحرباوي، مهتم بهندسة البرمجيات وبناء المنتجات الرقمية. أستمتع بتحويل الأفكار إلى حلول عملية، من التخطيط وتصميم التجربة إلى التطوير والتحسين.</p><p data-ar="أؤمن أن المنتج المميز لا يكتفي بأن يعمل؛ بل يجب أن يكون واضحًا، سريعًا، وممتعًا في الاستخدام." data-en="A great product should do more than work. It should feel clear, fast and enjoyable to use.">أؤمن أن المنتج المميز لا يكتفي بأن يعمل؛ بل يجب أن يكون واضحًا، سريعًا، وممتعًا في الاستخدام.</p><div class="about-sign">MOHAMED RAMADAN — SOFTWARE ENGINEER</div></div></div></section>
@@ -66,9 +108,21 @@
 <details><summary><span data-ar="هل يمكن تطوير موقع أو منصة من الصفر؟" data-en="Can you build a website or platform from scratch?">هل يمكن تطوير موقع أو منصة من الصفر؟</span><b>+</b></summary><p data-ar="نعم، يمكن العمل على الفكرة والتخطيط والواجهة والتطوير والاختبار ثم الإطلاق." data-en="Yes. The process can include planning, interface design, development, testing and launch.">نعم، يمكن العمل على الفكرة والتخطيط والواجهة والتطوير والاختبار ثم الإطلاق.</p></details>
 </div></div></section>
 <section class="contact" id="contact"><div class="wrap contact-inner"><div class="eyebrow">05 / <span data-ar="لديك فكرة؟" data-en="HAVE AN IDEA?">لديك فكرة؟</span></div><h2><span data-ar="لنصنع" data-en="Let’s build">لنصنع</span><br><em data-ar="شيئًا مميزًا." data-en="something remarkable.">شيئًا مميزًا.</em></h2><p data-ar="سواء عندك مشروع أو استفسار أو فكرة تحب تناقشها، يسعدني التواصل معك." data-en="Have a project, a question or an idea you would like to discuss? I’d be happy to hear from you.">سواء عندك مشروع أو استفسار أو فكرة تحب تناقشها، يسعدني التواصل معك.</p>
+<form class="lead-form" id="leadForm">
+<label for="leadName" data-ar="اسمك" data-en="Your name">اسمك</label>
+<input id="leadName" name="name" required placeholder="الاسم / Name">
+<label for="leadNeed" data-ar="محتاج تنفّذ إيه؟" data-en="What do you need built?">محتاج تنفّذ إيه؟</label>
+<select id="leadNeed" name="need"><option>موقع ويب / Website</option><option>تطبيق / Application</option><option>منصة تعليمية / Learning platform</option><option>لعبة أو تجربة تفاعلية / Game</option><option>أخرى / Other</option></select>
+<label for="leadDetails" data-ar="تفاصيل مختصرة" data-en="Brief details">تفاصيل مختصرة</label>
+<textarea id="leadDetails" name="details" rows="3" placeholder="احكيلي عن فكرتك..."></textarea>
+<button class="btn-primary dark" type="submit"><span data-ar="اطلب عرض سعر عبر واتساب" data-en="Request a quote on WhatsApp">اطلب عرض سعر عبر واتساب</span> ↗</button>
+</form>
 <div class="contact-actions"><a class="btn-primary dark" href="mailto:mhmdrmdanalhrbawy03@gmail.com"><span data-ar="راسلني عبر البريد" data-en="Email me">راسلني عبر البريد</span> ↗</a><a class="contact-detail" href="https://wa.me/201500492203" target="_blank" rel="noopener">WhatsApp · 01500492203 ↗</a><a class="contact-detail" href="tel:+201500492203">Call · 01500492203 ↗</a></div><div class="contact-flare"></div></div></section>
 </main>
 <footer class="footer wrap"><a class="logo" href="#home"><span class="logo-mark">م</span><span>MOHAMED <b>ALHERBAWY</b><small>SOFTWARE ENGINEER</small></span></a><p data-ar="صُنع بشغف واهتمام بالتفاصيل." data-en="Made with passion and attention to detail.">صُنع بشغف واهتمام بالتفاصيل.</p><div class="footer-social"><a href="mailto:mhmdrmdanalhrbawy03@gmail.com" aria-label="Email">✉</a><a href="https://wa.me/201500492203" target="_blank" rel="noopener" aria-label="WhatsApp">WA</a><a href="https://github.com/mhmdrmdanalhrbawy03-glitch" target="_blank" rel="noopener" aria-label="GitHub">GH</a></div></footer>
+<a class="whatsapp-float" href="https://wa.me/201500492203?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%AA%D9%81%D8%B3%D8%B1%20%D8%B9%D9%86%20%D8%AA%D9%86%D9%81%D9%8A%D8%B0%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9" target="_blank" rel="noopener" aria-label="تواصل واتساب">
+<span class="wa-icon">✆</span><span class="wa-label">WhatsApp · 01500492203</span>
+</a>
 </div>
 <script>
 (function(){
@@ -83,6 +137,15 @@
   btn.innerHTML=rtl?'◎ &nbsp; EN':'◎ &nbsp; عربي';
  }
  btn.addEventListener('click',()=>setLang(lang==='ar'?'en':'ar'));
+ const form=document.getElementById('leadForm');
+ form.addEventListener('submit',function(e){
+  e.preventDefault();
+  const name=document.getElementById('leadName').value.trim();
+  const need=document.getElementById('leadNeed').value;
+  const details=document.getElementById('leadDetails').value.trim();
+  const msg=`مرحباً محمد، أنا ${name}. أحتاج: ${need}. تفاصيل المشروع: ${details||'سأوضح التفاصيل على واتساب.'}`;
+  window.open('https://wa.me/201500492203?text='+encodeURIComponent(msg),'_blank','noopener');
+ });
  const menuBtn=document.getElementById('menuBtn'),nav=document.getElementById('nav');
  menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));
  nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
